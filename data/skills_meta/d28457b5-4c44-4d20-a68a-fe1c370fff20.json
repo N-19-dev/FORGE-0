@@ -1,0 +1,13 @@
+{
+  "id": "d28457b5-4c44-4d20-a68a-fe1c370fff20",
+  "name": "Fibonacci Generator",
+  "description": "Génère les N premiers nombres de la série de Fibonacci",
+  "file_path": "/Users/nathansornet/Documents/FORGE-0/skills/fibonacci_generator.py",
+  "dependencies": "[]",
+  "status": "active",
+  "created_at": "2026-03-13T23:49:43.377274+00:00",
+  "tags": "[\"Fibonacci\", \"s\\u00e9rie num\\u00e9rique\", \"g\\u00e9n\\u00e9rateur\"]",
+  "usage_count": 0,
+  "last_used": null,
+  "forge_cycle": 1
+}

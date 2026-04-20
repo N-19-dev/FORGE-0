@@ -1,0 +1,13 @@
+{
+  "id": "26b2d0a0-d978-4187-b426-e0cdeebc71fb",
+  "name": "synthese_validation",
+  "description": "Synthétise les résultats des étapes précédentes pour déterminer la validité globale de l'adresse e-mail.",
+  "file_path": "/Users/nathansornet/Documents/FORGE-0/skills/synthese_validation.py",
+  "dependencies": "[]",
+  "status": "active",
+  "created_at": "2026-03-14T10:29:00.413711+00:00",
+  "tags": "[\"synth\\u00e8se\", \"validation\"]",
+  "usage_count": 0,
+  "last_used": null,
+  "forge_cycle": 1
+}

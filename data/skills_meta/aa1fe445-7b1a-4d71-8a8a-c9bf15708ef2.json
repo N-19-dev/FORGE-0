@@ -1,0 +1,13 @@
+{
+  "id": "aa1fe445-7b1a-4d71-8a8a-c9bf15708ef2",
+  "name": "connexion_boite_messagerie",
+  "description": "Se connecter à la boîte de messagerie électronique pour récupérer les courriels.",
+  "file_path": "/Users/nathansornet/Documents/FORGE-0/skills/connexion_boite_messagerie.py",
+  "dependencies": "[]",
+  "status": "active",
+  "created_at": "2026-03-14T09:58:41.198213+00:00",
+  "tags": "[\"connexion\", \"messagerie\"]",
+  "usage_count": 0,
+  "last_used": null,
+  "forge_cycle": 1
+}

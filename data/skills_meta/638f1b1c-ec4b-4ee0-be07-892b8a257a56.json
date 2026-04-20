@@ -1,0 +1,13 @@
+{
+  "id": "638f1b1c-ec4b-4ee0-be07-892b8a257a56",
+  "name": "validation_syntaxique",
+  "description": "Vérifie si l'adresse e-mail est syntaxiquement correcte.",
+  "file_path": "/Users/nathansornet/Documents/FORGE-0/skills/validation_syntaxique.py",
+  "dependencies": "[]",
+  "status": "active",
+  "created_at": "2026-03-14T10:28:41.635966+00:00",
+  "tags": "[\"validation\", \"syntaxe\"]",
+  "usage_count": 0,
+  "last_used": null,
+  "forge_cycle": 1
+}

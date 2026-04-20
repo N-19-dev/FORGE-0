@@ -1,0 +1,13 @@
+{
+  "id": "a5890719-5b4e-412a-850e-770a58377cae",
+  "name": "salutation_contextuelle",
+  "description": "Génère une réponse de salutation adaptée au contexte de la question, incluant une expression de bienveillance, sans nécessité de jugement ou d'interprétation particulière.",
+  "file_path": "/Users/nathansornet/Documents/FORGE-0/skills/salutation_contextuelle.py",
+  "dependencies": "[]",
+  "status": "active",
+  "created_at": "2026-03-14T09:54:55.252453+00:00",
+  "tags": "[\"salutation\", \"contexte\", \"bienveillance\"]",
+  "usage_count": 0,
+  "last_used": null,
+  "forge_cycle": 1
+}

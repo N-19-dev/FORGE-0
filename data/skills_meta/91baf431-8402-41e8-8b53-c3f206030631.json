@@ -1,0 +1,13 @@
+{
+  "id": "91baf431-8402-41e8-8b53-c3f206030631",
+  "name": "Calcul des statistiques agrégées",
+  "description": "Calculer les statistiques agrégées (top 5 IPs les plus actives, top 5 URLs les plus demandées, répartition des codes HTTP 2xx/3xx/4xx/5xx, volume total transféré en MB)",
+  "file_path": "/Users/nathansornet/Documents/FORGE-0/skills/calcul_des_statistiques_agrégées.py",
+  "dependencies": "[]",
+  "status": "active",
+  "created_at": "2026-03-14T00:14:34.884743+00:00",
+  "tags": "[\"statistiques\", \"agr\\u00e9gation\", \"logs\"]",
+  "usage_count": 0,
+  "last_used": null,
+  "forge_cycle": 1
+}

@@ -1,0 +1,13 @@
+{
+  "id": "6ad9a5a5-3e15-4200-8f8a-3a43303e1426",
+  "name": "Génération du rapport JSON",
+  "description": "Génération du rapport JSON structuré avec les 3 fichiers les plus complexes, les modules les plus importés, la complexité moyenne du projet et des recommandations textuelles sur les fichiers à refactoriser en priorité.",
+  "file_path": "/Users/nathansornet/Documents/FORGE-0/skills/génération_du_rapport_json.py",
+  "dependencies": "[]",
+  "status": "active",
+  "created_at": "2026-03-14T00:16:02.842488+00:00",
+  "tags": "[\"rapport\", \"JSON\"]",
+  "usage_count": 0,
+  "last_used": null,
+  "forge_cycle": 1
+}

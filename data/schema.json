@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "description": "Schéma de métadonnées des skills FORGE-0",
+  "columns": {
+    "id": {
+      "type": "TEXT",
+      "primary_key": true,
+      "description": "UUID unique du skill"
+    },
+    "name": {
+      "type": "TEXT",
+      "not_null": true,
+      "description": "Nom court du skill"
+    },
+    "description": {
+      "type": "TEXT",
+      "description": "Ce que fait le skill"
+    },
+    "file_path": {
+      "type": "TEXT",
+      "description": "Chemin vers le fichier .py"
+    },
+    "dependencies": {
+      "type": "TEXT",
+      "description": "Dépendances JSON (liste)"
+    },
+    "status": {
+      "type": "TEXT",
+      "default": "active",
+      "description": "active | deprecated | broken"
+    },
+    "created_at": {
+      "type": "TEXT",
+      "description": "ISO-8601 timestamp"
+    },
+    "tags": {
+      "type": "TEXT",
+      "description": "Tags JSON pour la catégorisation"
+    },
+    "usage_count": {
+      "type": "INTEGER",
+      "default": 0,
+      "description": "Nombre d'utilisations"
+    },
+    "last_used": {
+      "type": "TEXT",
+      "description": "Dernière utilisation ISO-8601"
+    },
+    "forge_cycle": {
+      "type": "INTEGER",
+      "default": 1,
+      "description": "Cycle de forge (version)"
+    }
+  },
+  "semantic_keys": [
+    "name",
+    "description",
+    "tags"
+  ]
+}

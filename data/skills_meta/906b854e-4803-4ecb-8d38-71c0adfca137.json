@@ -1,0 +1,13 @@
+{
+  "id": "906b854e-4803-4ecb-8d38-71c0adfca137",
+  "name": "Parseur de logs Apache",
+  "description": "Parser chaque ligne de log pour extraire l'IP, le code de statut HTTP, l'URL demandée et la taille de la réponse",
+  "file_path": "/Users/nathansornet/Documents/FORGE-0/skills/parseur_de_logs_apache.py",
+  "dependencies": "[]",
+  "status": "active",
+  "created_at": "2026-03-14T00:07:14.175398+00:00",
+  "tags": "[\"parseur\", \"logs\", \"Apache\"]",
+  "usage_count": 0,
+  "last_used": null,
+  "forge_cycle": 1
+}

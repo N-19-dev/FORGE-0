@@ -1,0 +1,13 @@
+{
+  "id": "937943d6-11e6-4abf-9c3b-aab2cadffbad",
+  "name": "Générateur de résumé statistique",
+  "description": "Génère un résumé statistique basé sur les résultats précédents",
+  "file_path": "/Users/nathansornet/Documents/FORGE-0/skills/générateur_de_résumé_statistique.py",
+  "dependencies": "[]",
+  "status": "active",
+  "created_at": "2026-03-13T23:56:41.285294+00:00",
+  "tags": "[\"r\\u00e9sum\\u00e9 statistique\", \"formatage de donn\\u00e9es\"]",
+  "usage_count": 0,
+  "last_used": null,
+  "forge_cycle": 1
+}

@@ -1,0 +1,13 @@
+{
+  "id": "1cbed72c-bda1-46cf-a806-a41a960d1b94",
+  "name": "Compteur de mots",
+  "description": "Compte le nombre de mots dans le texte",
+  "file_path": "/Users/nathansornet/Documents/FORGE-0/skills/compteur_de_mots.py",
+  "dependencies": "[]",
+  "status": "active",
+  "created_at": "2026-03-13T23:56:37.904329+00:00",
+  "tags": "[\"comptage de mots\", \"analyse de texte\"]",
+  "usage_count": 0,
+  "last_used": null,
+  "forge_cycle": 1
+}
